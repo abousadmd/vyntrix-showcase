@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">VYNTRIX operations dashboard UI concept</title>
+<desc id="desc">An original static dashboard mockup using only synthetic readings: one illustrative device ready, 74 percent stock, 21 degrees Celsius, and one example warning.</desc>
+<defs><linearGradient id="depth" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#142841"/><stop offset="1" stop-color="#101823"/></linearGradient></defs>
+<rect width="1200" height="680" fill="#0b1018"/>
+<rect x="25" y="25" width="1150" height="630" rx="24" fill="#101823" stroke="#304258"/>
+<path d="M25 94H1175" stroke="#304258"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#f4f8fe">
+<rect x="56" y="45" width="30" height="30" rx="8" fill="#69b5ff"/>
+<path d="M63 54l8 12 8-12" fill="none" stroke="#082238" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99" y="67" font-size="22" font-weight="750" letter-spacing="2">VYNTRIX</text>
+<rect x="834" y="42" width="310" height="36" rx="18" fill="#17324c" stroke="#3f75a9"/>
+<text x="989" y="65" fill="#d0e8ff" font-size="14" text-anchor="middle" font-weight="700" letter-spacing="1">SYNTHETIC DATA &#8226; UI CONCEPT</text>
+<text x="58" y="136" fill="#8ec8ff" font-size="13" font-weight="700" letter-spacing="2">OPERATIONS / OVERVIEW</text>
+<text x="56" y="182" font-size="39" font-weight="700">Machine overview</text>
+<text x="58" y="213" fill="#acbdd0" font-size="16">Illustrative states for a single connected vending machine.</text>
+<g fill="#151f2d" stroke="#304258">
+<rect x="56" y="245" width="260" height="113" rx="14"/><rect x="332" y="245" width="260" height="113" rx="14"/>
+<rect x="608" y="245" width="260" height="113" rx="14"/><rect x="884" y="245" width="260" height="113" rx="14"/>
+<rect x="56" y="377" width="676" height="220" rx="14" fill="url(#depth)"/><rect x="748" y="377" width="396" height="220" rx="14"/>
+</g>
+<g fill="#acbdd0" font-size="13" font-weight="650" letter-spacing="1">
+<text x="75" y="274">DEVICE STATE</text><text x="351" y="274">INVENTORY</text>
+<text x="627" y="274">TEMPERATURE</text><text x="903" y="274">NOTICES</text>
+</g>
+<circle cx="82" cy="314" r="5" fill="#85e3b5"/>
+<text x="96" y="324" font-size="30" font-weight="700">Ready</text>
+<text x="351" y="324" font-size="30" font-weight="700">74%</text>
+<text x="627" y="324" font-size="30" font-weight="700">21 &#176;C</text>
+<text x="903" y="324" fill="#ffd480" font-size="29" font-weight="700">1 warning</text>
+<path d="M351 342h222" stroke="#2b3b50" stroke-width="4" stroke-linecap="round"/>
+<path d="M351 342h164" stroke="#69b5ff" stroke-width="4" stroke-linecap="round"/>
+<text x="76" y="410" font-size="18" font-weight="700">Temperature trend</text>
+<text x="710" y="410" font-size="13" text-anchor="end" fill="#acbdd0">Example readings</text>
+<g fill="#acbdd0" font-size="12">
+<text x="76" y="446">24 &#176;C</text><text x="76" y="493">21 &#176;C</text><text x="76" y="539">18 &#176;C</text>
+<text x="123" y="571">Start</text><text x="698" y="571" text-anchor="end">Latest example</text>
+</g>
+<path d="M123 441H701M123 488H701M123 534H701" stroke="#31465f" stroke-dasharray="4 5" fill="none"/>
+<path d="M123 505L219 499L315 471L411 478L507 460L603 478L701 488V533H123Z" fill="#458ad1" opacity=".18"/>
+<path d="M123 505L219 499L315 471L411 478L507 460L603 478L701 488" fill="none" stroke="#7dc1ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="701" cy="488" r="5" fill="#a6d5ff"/>
+<text x="769" y="410" font-size="18" font-weight="700">Status checks</text>
+<path d="M769 462h354m-354 48h354m-354 48h354" stroke="#304258"/>
+<g font-size="15">
+<circle cx="779" cy="444" r="4" fill="#85e3b5"/><text x="794" y="450">Device</text><text x="1121" y="450" text-anchor="end" fill="#b5f1d0">Ready</text>
+<circle cx="779" cy="492" r="4" fill="#ffd480"/><text x="794" y="498">Inventory</text><text x="1121" y="498" text-anchor="end" fill="#ffd480">One low-stock item</text>
+<circle cx="779" cy="540" r="4" fill="#85e3b5"/><text x="794" y="546">Temperature</text><text x="1121" y="546" text-anchor="end" fill="#b5f1d0">In range</text>
+</g>
+<text x="57" y="627" fill="#acbdd0" font-size="14">Concept preview only. No live system, customer data, or connected device.</text>
+</g>
+</svg>
