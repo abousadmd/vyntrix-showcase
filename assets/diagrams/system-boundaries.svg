@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="358" viewBox="0 0 1200 358" role="img" aria-labelledby="title desc">
+<title id="title">VYNTRIX system at a glance</title><desc id="desc">A conceptual diagram of a physical prototype, local edge control and web monitoring. It does not represent validated live integration.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141b31"/><stop offset="1" stop-color="#0b1220"/></linearGradient><linearGradient id="line"><stop stop-color="#cc53ff"/><stop offset="1" stop-color="#2bd8f8"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="356" rx="22" fill="url(#bg)" stroke="#344159"/>
+<path d="M36 105h1129" stroke="url(#line)" stroke-width="2"/>
+<g font-family="system-ui,Segoe UI,sans-serif"><text x="38" y="48" font-size="25" font-weight="700" fill="#f3f7fc">System at a glance</text><text x="38" y="79" font-size="17" fill="#aabbd3">Conceptual responsibilities • not an implementation diagram</text>
+<g stroke="#3d526e" stroke-width="1.5" fill="#111d2f"><rect x="38" y="138" width="336" height="142" rx="14"/><rect x="432" y="138" width="336" height="142" rx="14"/><rect x="826" y="138" width="336" height="142" rx="14"/></g>
+<g font-size="15" font-weight="650" fill="#7cddfd"><text x="60" y="172">01  MECHANICAL</text><text x="454" y="172">02  EMBEDDED</text><text x="848" y="172">03  FULL STACK</text></g>
+<g font-size="25" font-weight="700" fill="#f4f7ff"><text x="60" y="212">Physical prototype</text><text x="454" y="212">Local edge control</text><text x="848" y="212">Web monitoring</text></g>
+<g font-size="16" fill="#b1bfd2"><text x="60" y="245">Cabinet and product shelves</text><text x="454" y="245">Display and selection buttons</text><text x="848" y="245">Machine status and inventory</text></g>
+<g stroke="#8ca5c9" fill="none" stroke-width="2"><path d="M381 207h43l-7-6m7 6-7 6"/><path d="M775 207h43l-7-6m7 6-7 6" stroke-dasharray="4 4"/></g><text x="38" y="321" font-size="16" fill="#c6d5eb">Local interface demonstrated • integrated monitoring still being validated</text></g></svg>
