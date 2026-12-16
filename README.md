@@ -26,6 +26,8 @@ Developed independently by **[Mouad Abousad](https://github.com/abousadmd)**, Fu
 | [![Physical enclosure frame under construction](assets/prototype/enclosure-build.webp)](assets/prototype/enclosure-build.webp) | [![Powered display with generic welcome screen and physical controls](assets/prototype/control-panel.webp)](assets/prototype/control-panel.webp) |
 | Authentic prototype photo, cropped to the structure. | Authentic prototype photo, cropped to the local interface. |
 
+[Watch the 2.4-second, silent control-panel demonstration](assets/demonstrations/control-panel-demo.mp4). It shows a real button press and the LCD changing from the product menu to a checking message. It does not show a completed payment or dispense.
+
 ## System and dashboard
 
 ![High-level system diagram showing hardware, edge control and planned monitoring](assets/diagrams/system-boundaries.svg)
